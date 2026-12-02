@@ -45,7 +45,7 @@
 <circle cx="86" cy="231" r="4" fill="#0a8f58"><animate attributeName="opacity" values="1;.35;1" dur="2.4s" begin="-0.6s" repeatCount="indefinite"/></circle>
 <text x="98" y="236"><tspan fill="#1f2328" font-weight="500">self-hosting.service</tspan><tspan fill="#6f7887"> — Self-Hosting</tspan></text>
 <text x="145.0" y="257" text-anchor="end" fill="#6f7887">Active:</text><text x="153.4" y="257" fill="#0a8f58">active (running)</text>
-<text x="145.0" y="277" text-anchor="end" fill="#6f7887">Since:</text><text x="153.4" y="277" fill="#5b6472">2020-02-02 · 6y 9mo ago</text>
+<text x="145.0" y="277" text-anchor="end" fill="#6f7887">Since:</text><text x="153.4" y="277" fill="#5b6472">2020-02-02 · 6y 10mo ago</text>
 <rect x="66.5" y="300.5" width="439" height="77" rx="8" fill="#fffdf7" stroke="#e0dbd0"/>
 <circle cx="86" cy="321" r="4" fill="#0a8f58"><animate attributeName="opacity" values="1;.35;1" dur="2.4s" begin="-1.2s" repeatCount="indefinite"/></circle>
 <text x="98" y="326"><tspan fill="#1f2328" font-weight="500">cycling.service</tspan><tspan fill="#6f7887"> — Cycling</tspan></text>
